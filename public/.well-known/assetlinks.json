@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "pk.beastsports.app",
+      "sha256_cert_fingerprints": [
+        "A3:3E:C1:99:58:63:52:52:48:7E:30:5F:08:16:6E:AC:00:90:11:78:EF:B3:FC:2D:29:10:7F:FA:97:EB:6C:6A",
+        "7E:FE:A7:84:B9:34:63:50:DF:0E:A3:A8:2A:11:7C:95:58:56:6D:B0:75:40:87:08:70:EA:85:51:C0:5F:1D:FB",
+        "3F:20:88:92:11:9D:F8:86:C5:F9:74:81:EC:CA:60:DE:BD:CF:12:46:CA:2E:AD:4C:C5:46:E7:60:92:86:AF:CE"
+      ]
+    }
+  }
+]
